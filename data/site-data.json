@@ -1,0 +1,1208 @@
+{
+  "_cms_guide": {
+    "description": "Single source of truth for Entix Solutions website content (Products, Brochures, Projects, Reviews, and Corporate Credentials).",
+    "how_to_add_product": "1) Drop product image into /assets/products/ and PDF datasheet into /assets/brochures/. 2) Copy any entry inside 'products' below, give it a unique 'id', match 'category' to one of the 5 category IDs, and fill both 'en' and 'ar' fields.",
+    "how_to_add_project": "1) Drop project photo into /assets/projects/. 2) Add a new object to the 'projects' array with 'en' and 'ar' captions.",
+    "how_to_add_review": "Add a new object to the 'reviews' array with rating (1-5) and bilingual 'en' / 'ar' fields."
+  },
+  "company": {
+    "name": {
+      "en": "Entix Solutions Company (LLC)",
+      "ar": "شركة إنتيكس سوليشنز (شركة ذات مسؤولية محدودة)"
+    },
+    "shortName": {
+      "en": "ENTIX Solutions",
+      "ar": "إنتيكس سوليشنز"
+    },
+    "tagline": {
+      "en": "Advanced Access | Intelligent Automation | Secure Infrastructure",
+      "ar": "أنظمة دخول متطورة | أتمتة ذكية | بنية تحتية آمنة"
+    },
+    "crNumber": "7053255969",
+    "vatNumber": "314542042500003",
+    "nationalAddress": {
+      "shortAddress": "EKJB7890",
+      "buildingNo": "7890",
+      "secondaryNo": "4844",
+      "postalCode": "34441",
+      "en": {
+        "street": "King Abdulaziz Rd",
+        "district": "Madinat Al Ummal Dist.",
+        "city": "Al Khobar",
+        "country": "Kingdom of Saudi Arabia",
+        "formatted": "Short Address EKJB7890, Building 7890, King Abdulaziz Rd, Madinat Al Ummal Dist., Secondary No. 4844, Postal Code 34441, Al Khobar, Kingdom of Saudi Arabia"
+      },
+      "ar": {
+        "street": "طريق الملك عبدالعزيز",
+        "district": "حي مدينة العمال",
+        "city": "الخبر",
+        "country": "المملكة العربية السعودية",
+        "formatted": "العنوان المختصر EKJB7890، مبنى 7890، طريق الملك عبدالعزيز، حي مدينة العمال، الرقم الفرعي 4844، الرمز البريدي 34441، الخبر، المملكة العربية السعودية"
+      }
+    },
+    "phoneDisplay": "+966 51 142 1221",
+    "phoneHref": "+966511421221",
+    "whatsappNumber": "966511421221",
+    "email": "info@entixsolutions.com",
+    "website": "https://www.entixsolutions.com",
+    "googleMapsUrl": "https://maps.app.goo.gl/rCuULPh5XCKpHzcMA",
+    "masterCataloguePdf": "./assets/docs/ENTIX-SOLUTIONS.pdf",
+    "geo": {
+      "lat": 26.2974,
+      "lng": 50.2055
+    }
+  },
+  "categories": [
+    {
+      "id": "vehicle-perimeter",
+      "code": "01",
+      "image": "./assets/products/road-blockers.jpg",
+      "en": {
+        "name": "Vehicle Access & Perimeter Protection",
+        "shortName": "Vehicle & Perimeter",
+        "summary": "Crash-rated road blockers, hydraulic bollards, high-cycle arm barriers, tire killers, automated industrial gates, and perimeter security fencing."
+      },
+      "ar": {
+        "name": "أنظمة دخول المركبات وحماية المحيط",
+        "shortName": "المركبات وحماية المحيط",
+        "summary": "مصدات طرق عالية الأمان، أعمدة هيدروليكية، حواجز ذراعية عالية الكفاءة، قاتلات إطارات، بوابات صناعية مؤتمتة، وأسوار حماية محيطية."
+      }
+    },
+    {
+      "id": "pedestrian-access",
+      "code": "02",
+      "image": "./assets/products/speed-gates-turnstiles.jpg",
+      "en": {
+        "name": "Pedestrian Access & Control Systems",
+        "shortName": "Pedestrian Access",
+        "summary": "Biometric, RFID & mobile access control integrated with BMS/CCTV, optical speed gates, full-height turnstiles, revolving and automated glass doors."
+      },
+      "ar": {
+        "name": "أنظمة التحكم بدخول الأفراد والمشاة",
+        "shortName": "دخول الأفراد",
+        "summary": "أنظمة تحكم بيومترية وبطاقات ذكية متكاملة مع أنظمة المباني والمراقبة، بوابات سريعة، بوابات دوارة كاملة الارتفاع، وأبواب زجاجية أوتوماتيكية."
+      }
+    },
+    {
+      "id": "industrial-doors-docks",
+      "code": "03",
+      "image": "./assets/products/loading-dock-doors.jpg",
+      "en": {
+        "name": "Industrial Doors & Loading Dock Solutions",
+        "shortName": "Doors & Loading Docks",
+        "summary": "Electro-hydraulic dock levelers, insulated dock shelters, rapid high-speed roll doors for cold chain, sectional overhead doors, and heavy-duty shutters."
+      },
+      "ar": {
+        "name": "الأبواب الصناعية وحلول أرصفة التحميل",
+        "shortName": "الأبواب وأرصفة التحميل",
+        "summary": "جسور تحميل هيدروليكية وميكانيكية، ستائر عزل الأرصفة، أبواب سريعة للتبريد والغرف النظيفة، أبواب مقطعية معزولة، وشتر صناعي للخدمة الشاقة."
+      }
+    },
+    {
+      "id": "warehouse-racking-automation",
+      "code": "04",
+      "image": "./assets/products/pallet-racking.jpg",
+      "en": {
+        "name": "Warehouse Racking, Storage & Automation",
+        "shortName": "Warehousing & Racking",
+        "summary": "High-density selective, drive-in, radio shuttle, VNA & cantilever pallet racking, industrial shelving, automated conveyors, and RFID/barcode WMS tagging."
+      },
+      "ar": {
+        "name": "أرفف المستودعات والتخزين والأتمتة",
+        "shortName": "المستودعات والأرفف",
+        "summary": "أنظمة أرفف طبليات انتقائية ومكوكية وعالية الكثافة وكابولية، أرفف تخزين صناعية، سيور ناقلة مؤتمتة، ومعدات جرد وتعقب عبر RFID والباركود."
+      }
+    },
+    {
+      "id": "workplace-forklift-safety",
+      "code": "05",
+      "image": "./assets/products/polymer-safety-barriers.jpg",
+      "en": {
+        "name": "Workplace, Traffic & Forklift Safety",
+        "shortName": "Workplace & Forklift Safety",
+        "summary": "Impact-absorbing flexible polymer guardrails, rack & column protectors, road traffic calming systems, and intelligent forklift collision-avoidance zones."
+      },
+      "ar": {
+        "name": "حلول سلامة بيئة العمل والمرور والرافعات",
+        "shortName": "سلامة العمل والرافعات",
+        "summary": "حواجز بوليمر مرنة ممتصة للصدمات، واقيات أرفف وأعمدة، أنظمة تهدئة المرور، وحلول ذكية لمنع تصادم الرافعات الشوكية وتأمين مناطق المشاة."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "arm-barriers",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-VB-600",
+      "image": "./assets/products/arm-barriers.jpg",
+      "brochurePdf": "./assets/brochures/entix-vehicle-access-arm-barriers.pdf",
+      "en": {
+        "title": "High-Cycle Arm Barriers",
+        "shortDesc": "Brushless DC & electro-mechanical automatic boom barriers engineered for 100% continuous duty in high-traffic parking, commercial complexes, and industrial gates.",
+        "applications": [
+          "Industrial Logistics Parks & Ports",
+          "Commercial Parking & Toll Lanes",
+          "ANPR / UHF RFID Integrated Entry"
+        ],
+        "specs": [
+          "3m–8m Boom",
+          "0.9s–4.0s Cycle",
+          "IP55 / +55°C Rated"
+        ]
+      },
+      "ar": {
+        "title": "الحواجز الذراعية عالية الكفاءة",
+        "shortDesc": "حواجز مرورية أوتوماتيكية بمحركات عالية التحمل مصممة للعمل المتواصل بنسبة 100% في المواقف التجارية والمجمعات الصناعية وبوابات الشحن.",
+        "applications": [
+          "المناطق اللوجستية والموانئ الصناعية",
+          "مواقف السيارات التجارية ومسارات الدخول",
+          "تكامل مباشر مع قراءة اللوحات وبطاقات UHF"
+        ],
+        "specs": [
+          "ذراع 3 إلى 8 متر",
+          "فتح 0.9–4 ثوانٍ",
+          "حماية IP55 ومقاومة +55°م"
+        ]
+      }
+    },
+    {
+      "id": "road-blockers-wedge",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-RB-K12",
+      "image": "./assets/products/road-blockers.jpg",
+      "brochurePdf": "./assets/brochures/entix-road-blockers-wedge-barriers.pdf",
+      "en": {
+        "title": "High-Security Road Blockers & Wedge Barriers",
+        "shortDesc": "Crash-rated hydraulic road blockers and shallow-mount wedge barriers engineered for hostile vehicle mitigation (HVM) at critical infrastructure checkpoints.",
+        "applications": [
+          "Oil, Gas & Petrochemical Plants",
+          "Government & Sovereign Facilities",
+          "Data Centers & Defense Perimeters"
+        ],
+        "specs": [
+          "PAS 68 / IWA 14-1",
+          "EFO < 1.5s",
+          "2m–6m Width"
+        ]
+      },
+      "ar": {
+        "title": "مصدات الطرق والحواجز الإسفينية عالية الأمان",
+        "shortDesc": "مصدات طرق هيدروليكية وحواجز إسفينية معتمدة ضد اختراق المركبات لحماية المنشآت الحيوية والحكومية وقطاع الطاقة والبتروكيماويات.",
+        "applications": [
+          "منشآت النفط والغاز والبتروكيماويات",
+          "المباني الحكومية والمرافق السيادية",
+          "مراكز البيانات والمنشآت عالية الحساسية"
+        ],
+        "specs": [
+          "معيار PAS 68 / IWA 14",
+          "رفع طوارئ < 1.5 ثانية",
+          "عرض 2 إلى 6 متر"
+        ]
+      }
+    },
+    {
+      "id": "security-bollards",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-BL-316",
+      "image": "./assets/products/bollards.jpg",
+      "brochurePdf": "./assets/brochures/entix-security-bollards.pdf",
+      "en": {
+        "title": "Fixed & Automatic Hydraulic Bollards",
+        "shortDesc": "Architectural AISI 316 stainless steel rising hydraulic, electromechanical, and fixed anti-ram bollards combining perimeter defense with modern urban aesthetics.",
+        "applications": [
+          "Corporate Headquarters & Plazas",
+          "VIP Compounds & Embassies",
+          "Pedestrian Zone Protection"
+        ],
+        "specs": [
+          "AISI 304 / 316",
+          "K4–K12 Crash Rated",
+          "360° LED Crown"
+        ]
+      },
+      "ar": {
+        "title": "الأعمدة الأمنية الثابتة والأوتوماتيكية",
+        "shortDesc": "أعمدة أمنية هيدروليكية وكهروميكانيكية وثابتة من الستانلس ستيل المقاوم للصدأ، تجمع بين الحماية القصوى ضد الصدمات والمظهر المعماري الراقي.",
+        "applications": [
+          "المقرات الرئيسية والساحات التجارية",
+          "المجمعات السكنية الفاخرة والسفارات",
+          "فصل وحماية ممرات المشاة والمحاور الحساسة"
+        ],
+        "specs": [
+          "ستانلس ستيل 316",
+          "مقاومة صدمات K4–K12",
+          "إضاءة LED محيطية 360°"
+        ]
+      }
+    },
+    {
+      "id": "tire-killers",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-TK-40T",
+      "image": "./assets/products/tire-killers.jpg",
+      "brochurePdf": "./assets/brochures/entix-tire-killers-gate-automation.pdf",
+      "en": {
+        "title": "One-Directional Tire Killers",
+        "shortDesc": "Heavy-duty flush-mount and surface-mount hardened steel spikes enforcing strict one-way traffic flow and preventing tailgating or wrong-way vehicle intrusion.",
+        "applications": [
+          "Secure Exit Lanes & Logistics Yards",
+          "High-Security Checkpoint Interlocks",
+          "Restricted Government Parking"
+        ],
+        "specs": [
+          "40-Ton Axle Load",
+          "Hydraulic / Manual",
+          "Hardened Steel Spikes"
+        ]
+      },
+      "ar": {
+        "title": "قاتلات الإطارات أحادية الاتجاه",
+        "shortDesc": "أشواك فولاذية مقساة (مدفونة أو سطحية) لمنع الدخول العكسي غير المصرح به وإحكام السيطرة على مخارج المركبات في المنشآت المحمية.",
+        "applications": [
+          "مسارات الخروج الآمن وساحات الشاحنات",
+          "نقاط التفتيش الأمنية المزدوجة",
+          "مواقف المنشآت المقيدة والحساسة"
+        ],
+        "specs": [
+          "تحمل محوري 40 طن",
+          "تشغيل هيدروليكي / آلي",
+          "أشواك فولاذية مقساة"
+        ]
+      }
+    },
+    {
+      "id": "sliding-swing-gates",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-GA-4000",
+      "image": "./assets/products/sliding-gates.jpg",
+      "brochurePdf": "./assets/brochures/entix-tire-killers-gate-automation.pdf",
+      "en": {
+        "title": "Heavy-Duty Sliding & Swing Gate Automation",
+        "shortDesc": "Industrial-grade cantilever sliding gates, tracked gates, and automated swing gate operators engineered for wide spans and heavy continuous industrial traffic.",
+        "applications": [
+          "Factory & Warehouse Main Entrances",
+          "Residential & Industrial Compounds",
+          "Heavy Truck Yard Gates"
+        ],
+        "specs": [
+          "Up to 4,000 kg Leaf",
+          "Cantilever / Tracked",
+          "Photocell Safety"
+        ]
+      },
+      "ar": {
+        "title": "أتمتة البوابات المنزلقة والمفصلية الثقيلة",
+        "shortDesc": "محركات وأنظمة أتمتة متكاملة للبوابات الصناعية المنزلقة والمفصلية ذات الأوزان الثقيلة والفتحات العريضة للعمل الشاق والمتواصل.",
+        "applications": [
+          "المداخل الرئيسية للمصانع والمستودعات",
+          "المجمعات السكنية والمنشآت الصناعية",
+          "بوابات ساحات الشحن والنقل الثقيل"
+        ],
+        "specs": [
+          "حتى 4,000 كجم",
+          "انزلاق حر أو على مسار",
+          "حساسات أمان ضوئية"
+        ]
+      }
+    },
+    {
+      "id": "perimeter-fencing",
+      "category": "vehicle-perimeter",
+      "sku": "ENT-PF-358",
+      "image": "./assets/products/perimeter-fencing.jpg",
+      "brochurePdf": "./assets/brochures/entix-perimeter-fencing-systems.pdf",
+      "en": {
+        "title": "Complete Perimeter Protection & Fencing Systems",
+        "shortDesc": "Turnkey 358 anti-climb security mesh, palisade fencing, and HCIS-aligned perimeter systems ready for PIDS intrusion sensors and CCTV thermal analytics.",
+        "applications": [
+          "Industrial Zones & Utility Substations",
+          "Logistics & Free-Zone Boundaries",
+          "Critical Infrastructure Perimeters"
+        ],
+        "specs": [
+          "358 Anti-Climb Mesh",
+          "Hot-Dip Galvanized",
+          "PIDS / CCTV Ready"
+        ]
+      },
+      "ar": {
+        "title": "أنظمة الحماية المحيطية والأسوار الأمنية",
+        "shortDesc": "أسوار أمنية متكاملة مضادة للتسلق (358) وأسوار معدنية متوافقة مع اشتراطات الأمن الصناعي وقابلة للربط مع حساسات الاختراق والكاميرات الحرارية.",
+        "applications": [
+          "المدن الصناعية ومحطات الطاقة والمرافق",
+          "حدود المناطق اللوجستية والمستودعات الكبرى",
+          "محيط المنشآت الحيوية والحساسة"
+        ],
+        "specs": [
+          "شبك 358 مضاد للتسلق",
+          "مجلفن بالغمس الساخن",
+          "جاهز لأنظمة PIDS"
+        ]
+      }
+    },
+    {
+      "id": "biometric-access-control",
+      "category": "pedestrian-access",
+      "sku": "ENT-AC-PRO",
+      "image": "./assets/products/biometric-access.jpg",
+      "brochurePdf": "./assets/brochures/entix-biometric-rfid-access-control.pdf",
+      "en": {
+        "title": "Biometric, RFID, PIN & Mobile Access Control",
+        "shortDesc": "Enterprise multi-modal access control utilizing 3D facial recognition, RFID smart cards, PIN, and NFC/BLE mobile credentials with native BMS, CCTV & FACP integration.",
+        "applications": [
+          "Corporate Towers & Multi-Site Campuses",
+          "Server Rooms & Restricted Labs",
+          "Time-Attendance & Visitor Management"
+        ],
+        "specs": [
+          "Face / RFID / BLE",
+          "OSDP v2 Encrypted",
+          "BMS & CCTV Sync"
+        ]
+      },
+      "ar": {
+        "title": "أنظمة التحكم بالدخول البيومترية والبطاقات الذكية",
+        "shortDesc": "أنظمة دخول متطورة بالتعرف ثلاثي الأبعاد على الوجه، البصمة، بطاقات RFID، الأرقام السرية، والهاتف الذكي مع تكامل كامل مع أنظمة المباني والمراقبة.",
+        "applications": [
+          "الأبراج الإدارية والمنشآت متعددة الفروع",
+          "غرف الخوادم والمختبرات والمناطق المقيدة",
+          "إدارة الزوار والحضور والانصراف"
+        ],
+        "specs": [
+          "وجه / RFID / جوال",
+          "تشفير OSDP v2",
+          "تكامل BMS و CCTV"
+        ]
+      }
+    },
+    {
+      "id": "speed-gates-tripod",
+      "category": "pedestrian-access",
+      "sku": "ENT-TS-SG40",
+      "image": "./assets/products/speed-gates-turnstiles.jpg",
+      "brochurePdf": "./assets/brochures/entix-speed-gates-turnstiles.pdf",
+      "en": {
+        "title": "Speed Gates & Tripod Turnstiles",
+        "shortDesc": "High-throughput optical speed gates with tempered glass swing wings and robust stainless steel tripod turnstiles offering anti-tailgating detection for busy lobbies.",
+        "applications": [
+          "Executive Corporate Headquarters",
+          "Transport Hubs & Metro Stations",
+          "Commercial Towers & Universities"
+        ],
+        "specs": [
+          "40+ Persons / Min",
+          "Anti-Tailgate IR",
+          "Fire-Alarm Release"
+        ]
+      },
+      "ar": {
+        "title": "البوابات السريعة والحواجز ثلاثية الأذرع",
+        "shortDesc": "بوابات مرور سريعة بأجنحة زجاجية مقساة وحواجز ثلاثية من الستانلس ستيل مزودة بمستشعرات منع التسلل لتنظيم تدفق الأفراد بسلاسة وأمان.",
+        "applications": [
+          "المقرات الرئيسية للشركات الكبرى",
+          "محطات النقل والمراكز التجارية",
+          "المباني الإدارية والجامعات"
+        ],
+        "specs": [
+          "أكثر من 40 شخص/دقيقة",
+          "حساسات منع التسلل",
+          "فتح تلقائي للطوارئ"
+        ]
+      }
+    },
+    {
+      "id": "full-half-turnstiles",
+      "category": "pedestrian-access",
+      "sku": "ENT-TS-FH220",
+      "image": "./assets/products/full-height-turnstiles.jpg",
+      "brochurePdf": "./assets/brochures/entix-speed-gates-turnstiles.pdf",
+      "en": {
+        "title": "Full-Height & Half-Height Security Turnstiles",
+        "shortDesc": "Heavy-duty floor-to-ceiling single and tandem rotor turnstiles engineered for unmanned, tamper-proof perimeter pedestrian verification in harsh outdoor climates.",
+        "applications": [
+          "Petrochemical & Industrial Plant Gates",
+          "Construction & Labor Camp Entry",
+          "Stadiums & High-Security Facilities"
+        ],
+        "specs": [
+          "304/316 Stainless",
+          "Single / Tandem Rotor",
+          "Outdoor IP65"
+        ]
+      },
+      "ar": {
+        "title": "البوابات الدوارة الأمنية كاملة ونصف الارتفاع",
+        "shortDesc": "بوابات دوارة فولاذية متينة كاملة ونصف الارتفاع مصممة للتحكم الصارم وغير المأهول بدخول الأفراد في البيئات الصناعية والمكشوفة.",
+        "applications": [
+          "مداخل مصانع البتروكيماويات والمنشآت الصناعية",
+          "مشاريع المقاولات ومجمعات العمالة",
+          "الملاعب والمنشآت ذات المتطلبات الأمنية العالية"
+        ],
+        "specs": [
+          "ستانلس ستيل 304/316",
+          "أحادي أو مزدوج",
+          "مقاومة خارجية IP65"
+        ]
+      }
+    },
+    {
+      "id": "revolving-sliding-doors",
+      "category": "pedestrian-access",
+      "sku": "ENT-AD-RV34",
+      "image": "./assets/products/revolving-doors.jpg",
+      "brochurePdf": "./assets/brochures/entix-revolving-sliding-glass-doors.pdf",
+      "en": {
+        "title": "Automated Revolving & Sliding Glass Doors",
+        "shortDesc": "Architectural 3-wing and 4-wing revolving doors alongside EN 16005 automated sliding glass entrances minimizing HVAC cooling loss in Saudi Arabia's climate.",
+        "applications": [
+          "Hotels, Airports & Corporate Towers",
+          "Hospitals & Hermetic Clean Zones",
+          "Premium Retail & Public Buildings"
+        ],
+        "specs": [
+          "EN 16005 Certified",
+          "HVAC Thermal Seal",
+          "Emergency Breakout"
+        ]
+      },
+      "ar": {
+        "title": "الأبواب الدوارة والأبواب الزجاجية المنزلقة الأوتوماتيكية",
+        "shortDesc": "أبواب دوارة معمارية وأبواب زجاجية منزلقة أوتوماتيكية مطابقة لمعيار EN 16005 لتعزيز كفاءة التبريد وتقليل هدر الطاقة في المباني الحديثة.",
+        "applications": [
+          "الفنادق والمطارات والأبراج المكتبية",
+          "المستشفيات والمراكز الطبية والغرف المعقمة",
+          "المراكز التجارية والمرافق العامة"
+        ],
+        "specs": [
+          "معتمد EN 16005",
+          "عزل حراري للتكييف",
+          "نظام خروج طوارئ"
+        ]
+      }
+    },
+    {
+      "id": "dock-levelers",
+      "category": "industrial-doors-docks",
+      "sku": "ENT-DL-10T",
+      "image": "./assets/products/loading-dock-doors.jpg",
+      "brochurePdf": "./assets/brochures/entix-loading-dock-levelers-shelters.pdf",
+      "en": {
+        "title": "Hydraulic & Mechanical Dock Levelers",
+        "shortDesc": "Heavy-duty electro-hydraulic swing-lip and telescopic-lip dock levelers bridging warehouse floors and trailer beds safely for fast forklift loading.",
+        "applications": [
+          "3PL Distribution & Logistics Hubs",
+          "Manufacturing Dispatch Bays",
+          "FMCG & Cold-Chain Terminals"
+        ],
+        "specs": [
+          "6T – 15T Capacity",
+          "Swing / Telescopic Lip",
+          "Velocity Fuse Safety"
+        ]
+      },
+      "ar": {
+        "title": "جسور التحميل الهيدروليكية والميكانيكية",
+        "shortDesc": "منصات وجسور تحميل هيدروليكية وميكانيكية عالية التحمل لمعادلة فرق الارتفاع بين رصيف المستودع والشاحنات لضمان سرعة وسلامة المناولة.",
+        "applications": [
+          "مراكز التوزيع والخدمات اللوجستية 3PL",
+          "أرصفة شحن المصانع والمستودعات المركزية",
+          "محطات الأغذية وسلاسل التبريد"
+        ],
+        "specs": [
+          "سعة 6 إلى 15 طن",
+          "شفة مفصلية أو تلسكوبية",
+          "صمام أمان هيدروليكي"
+        ]
+      }
+    },
+    {
+      "id": "dock-shelters-seals",
+      "category": "industrial-doors-docks",
+      "sku": "ENT-DS-INF",
+      "image": "./assets/products/dock-shelters.jpg",
+      "brochurePdf": "./assets/brochures/entix-loading-dock-levelers-shelters.pdf",
+      "en": {
+        "title": "Dock Shelters, Seals & Loading Bay Packages",
+        "shortDesc": "Retractable curtain, cushion foam, and inflatable dock shelters complete with heavy-duty bumpers, wheel guides, and traffic light interlocks.",
+        "applications": [
+          "Temperature-Controlled Loading Bays",
+          "Dust & Sandstorm Sealing in GCC",
+          "Turnkey Multi-Bay Logistics Parks"
+        ],
+        "specs": [
+          "Curtain / Inflatable",
+          "Thermal & Dust Seal",
+          "Wheel Guides & Bumpers"
+        ]
+      },
+      "ar": {
+        "title": "ستائر وعوازل أرصفة التحميل المتكاملة",
+        "shortDesc": "ستائر عزل قابلة للطي وموسدات هوائية لأرصفة التحميل مع مصدات مطاطية وموجهات عجلات وإشارات ضوئية لحماية البضائع من الحرارة والغبار.",
+        "applications": [
+          "أرصفة التحميل المبردة والمكيفة",
+          "العزل ضد الغبار والعوامل الجوية في الخليج",
+          "مجمعات المستودعات متعددة الأرصفة"
+        ],
+        "specs": [
+          "ستائر أو عزل هوائي",
+          "عزل حراري ومقاوم للغبار",
+          "مصدات وموجهات شاحنات"
+        ]
+      }
+    },
+    {
+      "id": "high-speed-doors",
+      "category": "industrial-doors-docks",
+      "sku": "ENT-HS-250",
+      "image": "./assets/products/high-speed-doors.jpg",
+      "brochurePdf": "./assets/brochures/entix-high-speed-rapid-roll-doors.pdf",
+      "en": {
+        "title": "High-Speed Rapid Roll Doors",
+        "shortDesc": "Self-repairing rapid roll-up industrial doors operating up to 2.5 m/s to maintain thermal zoning, pressure differentials, and hygiene in high-traffic aisles.",
+        "applications": [
+          "Cold Storage & Freezer Facilities (-25°C)",
+          "Pharmaceutical & Food Cleanrooms",
+          "High-Frequency Forklift Passages"
+        ],
+        "specs": [
+          "Up to 2.5 m/s Speed",
+          "Self-Repair Curtain",
+          "Light Curtain Safety"
+        ]
+      },
+      "ar": {
+        "title": "الأبواب الصناعية السريعة (رابيد رول)",
+        "shortDesc": "أبواب سريعة ذاتية الإصلاح تصل سرعتها إلى 2.5 م/ث للحفاظ على درجات الحرارة والنظافة وتقليل فاقد التبريد في الممرات عالية الحركة.",
+        "applications": [
+          "مستودعات التبريد والتجميد حتى -25°م",
+          "الغرف النظيفة ومصانع الأغذية والأدوية",
+          "ممرات الرافعات الشوكية كثيفة الحركة"
+        ],
+        "specs": [
+          "سرعة حتى 2.5 م/ث",
+          "إعادة تموضع ذاتية",
+          "ستارة أمان ضوئية"
+        ]
+      }
+    },
+    {
+      "id": "sectional-overhead-doors",
+      "category": "industrial-doors-docks",
+      "sku": "ENT-SD-ISO42",
+      "image": "./assets/products/sectional-doors.jpg",
+      "brochurePdf": "./assets/brochures/entix-sectional-doors-roll-up-shutters.pdf",
+      "en": {
+        "title": "Insulated Sectional Overhead Industrial Doors",
+        "shortDesc": "42mm–80mm polyurethane-insulated galvanized steel sectional doors engineered for maximum thermal efficiency, wind-load resistance, and smooth vertical clearance.",
+        "applications": [
+          "Logistics Warehouses & Hangars",
+          "Automotive Workshops & Service Bays",
+          "Industrial Plants & Loading Docks"
+        ],
+        "specs": [
+          "42–80mm PU Panel",
+          "High / Vertical Lift",
+          "Wind-Load Certified"
+        ]
+      },
+      "ar": {
+        "title": "الأبواب المقطعية الصناعية المعزولة",
+        "shortDesc": "أبواب مقطعية من ألواح فولاذية معزولة بالبولي يوريثان بسماكة 42–80 مم توفر أعلى كفاءة عزل حراري ومقاومة للرياح وأمان تشغيلي فائق.",
+        "applications": [
+          "المستودعات اللوجستية والهناجر الصناعية",
+          "مراكز صيانة المركبات والمعدات الثقيلة",
+          "المصانع وأرصفة الشحن والتفريغ"
+        ],
+        "specs": [
+          "عزل 42–80 مم",
+          "مسار مرتفع أو عمودي",
+          "مقاومة عالية للرياح"
+        ]
+      }
+    },
+    {
+      "id": "roll-up-shutters",
+      "category": "industrial-doors-docks",
+      "sku": "ENT-RS-HD",
+      "image": "./assets/products/roll-up-shutters.jpg",
+      "brochurePdf": "./assets/brochures/entix-sectional-doors-roll-up-shutters.pdf",
+      "en": {
+        "title": "Heavy-Duty Roll-Up Shutters",
+        "shortDesc": "Space-saving galvanized steel and insulated aluminum motorized rolling shutters built for rugged industrial security and fire-rated compartment closures.",
+        "applications": [
+          "Warehouses, Factories & Depots",
+          "Commercial Service & Loading Entries",
+          "Heavy Industrial Workshop Openings"
+        ],
+        "specs": [
+          "Galvanized / Insulated",
+          "Direct-Shaft Motor",
+          "Anti-Drop Safety"
+        ]
+      },
+      "ar": {
+        "title": "أبواب الشتر الصناعية للخدمة الشاقة",
+        "shortDesc": "أبواب شتر دوارة من الفولاذ المجلفن أو الألمنيوم المعزول بمحركات صناعية قوية لتوفير حماية موثوقة وتوفير المساحة في الفتحات الصناعية.",
+        "applications": [
+          "المصانع والمستودعات ومخازن المعدات",
+          "مداخل الخدمات التجارية والتحميل",
+          "الورش الصناعية والفتحات الواسعة"
+        ],
+        "specs": [
+          "فولاذ مجلفن / معزول",
+          "محرك عمود مباشر",
+          "مانع سقوط أوتوماتيكي"
+        ]
+      }
+    },
+    {
+      "id": "pallet-racking-systems",
+      "category": "warehouse-racking-automation",
+      "sku": "ENT-RK-FEM",
+      "image": "./assets/products/pallet-racking.jpg",
+      "brochurePdf": "./assets/brochures/entix-warehouse-pallet-racking.pdf",
+      "en": {
+        "title": "Pallet Racking Systems (Selective, Shuttle, VNA & Cantilever)",
+        "shortDesc": "FEM & EN 15512 certified structural warehouse racking engineered to maximize vertical cubic utilization across Selective, Drive-In, Radio Shuttle, VNA, and Cantilever layouts.",
+        "applications": [
+          "High-Density 3PL & Cold-Chain Warehouses",
+          "Oilfield Pipe & Heavy Steel Cantilever Yards",
+          "Automated Radio Shuttle & VNA Facilities"
+        ],
+        "specs": [
+          "FEM / EN 15512",
+          "Selective / Shuttle / VNA",
+          "CAD Layout & Audits"
+        ]
+      },
+      "ar": {
+        "title": "أنظمة أرفف الطبليات (الانتقائية، المكوكية، VNA والكابولية)",
+        "shortDesc": "أنظمة أرفف تخزين فولاذية معتمدة وفق معايير FEM و EN 15512 لتعظيم الاستفادة الرأسية من المستودعات بجميع أنواعها الانتقائية والمكوكية والكابولية.",
+        "applications": [
+          "المستودعات اللوجستية ومستودعات التبريد عالية الكثافة",
+          "ساحات تخزين الأنابيب والحديد الثقيل (كابولية)",
+          "المرافق المؤتمتة بنظام المكوك اللاسلكي والممرات الضيقة"
+        ],
+        "specs": [
+          "معيار FEM / EN 15512",
+          "انتقائي / مكوكي / VNA",
+          "تصميم CAD وفحص سنوي"
+        ]
+      }
+    },
+    {
+      "id": "industrial-shelving",
+      "category": "warehouse-racking-automation",
+      "sku": "ENT-SH-MT",
+      "image": "./assets/products/industrial-shelving.jpg",
+      "brochurePdf": "./assets/brochures/entix-warehouse-pallet-racking.pdf",
+      "en": {
+        "title": "Industrial Storage & Multi-Tier Shelving",
+        "shortDesc": "Modular long-span shelving, heavy-duty boltless steel shelving, and structural mezzanine systems engineered for spare parts, e-commerce picking, and archive facilities.",
+        "applications": [
+          "Spare Parts & Maintenance Stores",
+          "E-Commerce Fulfillment Picking Zones",
+          "Multi-Tier Mezzanine Warehouses"
+        ],
+        "specs": [
+          "Long-Span & Mezzanine",
+          "Powder-Coated Steel",
+          "Modular Expansion"
+        ]
+      },
+      "ar": {
+        "title": "خيارات التخزين الصناعي والأرفف متعددة الطوابق",
+        "shortDesc": "أرفف صناعية معيارية طويلة المدى ومنصات ميزانين فولاذية مصممة لمستودعات قطع الغيار والتجارة الإلكترونية وعمليات الالتقاط اليدوي السريع.",
+        "applications": [
+          "مخازن قطع الغيار والصيانة الصناعية",
+          "مناطق تجهيز طلبات التجارة الإلكترونية",
+          "توسعة المساحات التخزينية بطوابق الميزانين"
+        ],
+        "specs": [
+          "أرفف طويلة وميزانين",
+          "فولاذ مطلي حرارياً",
+          "قابلة للتوسعة"
+        ]
+      }
+    },
+    {
+      "id": "warehouse-conveyors",
+      "category": "warehouse-racking-automation",
+      "sku": "ENT-CV-AUTO",
+      "image": "./assets/products/warehouse-conveyors.jpg",
+      "brochurePdf": "./assets/brochures/entix-warehouse-conveyors-rfid.pdf",
+      "en": {
+        "title": "Warehouse Conveyors & Material Handling",
+        "shortDesc": "Motorized roller, belt, gravity, and telescopic truck-loading conveyors engineered to eliminate manual bottlenecks and accelerate fulfillment throughput.",
+        "applications": [
+          "Parcel Sortation & Courier Hubs",
+          "Manufacturing Assembly & Packaging Lines",
+          "Direct Truck Loading & Unloading"
+        ],
+        "specs": [
+          "Roller / Belt / Telescopic",
+          "High-Throughput Sortation",
+          "PLC Controlled"
+        ]
+      },
+      "ar": {
+        "title": "السيور الناقلة وأنظمة مناولة المواد",
+        "shortDesc": "سيور ناقلة كهربائية وبكرات وجاذبية وسيور تلسكوبية لتحميل الشاحنات، مصممة لرفع كفاءة التشغيل وتقليل المناولة اليدوية في خطوط التوزيع والإنتاج.",
+        "applications": [
+          "مراكز فرز الطرود وشركات الشحن السريع",
+          "خطوط الإنتاج والتعبئة والتغليف",
+          "التحميل والتفريغ السريع للشاحنات"
+        ],
+        "specs": [
+          "بكرات / سير / تلسكوبي",
+          "فرز عالي الكفاءة",
+          "تحكم ذكي PLC"
+        ]
+      }
+    },
+    {
+      "id": "inventory-rfid-barcode",
+      "category": "warehouse-racking-automation",
+      "sku": "ENT-ID-WMS",
+      "image": "./assets/products/inventory-rfid.jpg",
+      "brochurePdf": "./assets/brochures/entix-warehouse-conveyors-rfid.pdf",
+      "en": {
+        "title": "Inventory & RFID / Barcode Tagging Equipment",
+        "shortDesc": "Industrial UHF RFID portals, rugged handheld barcode scanners, and thermal labeling hardware integrating real-time stock accuracy directly into SAP, Oracle, or WMS.",
+        "applications": [
+          "Real-Time Pallet & Asset Tracking",
+          "Automated Dock-Door RFID Receiving",
+          "ERP / WMS Inventory Synchronization"
+        ],
+        "specs": [
+          "UHF RFID & 2D Barcode",
+          "IP65 Rugged Scanners",
+          "WMS / ERP API Ready"
+        ]
+      },
+      "ar": {
+        "title": "معدات الجرد والتتبع عبر RFID والباركود",
+        "shortDesc": "بوابات قراءة RFID، ماسحات باركود صناعية عالية التحمل، وطابعات ملصقات حرارية لمتابعة المخزون لحظياً والربط المباشر مع أنظمة WMS و ERP.",
+        "applications": [
+          "تتبع الأصول والطبليات في الوقت الفعلي",
+          "بوابات استلام آلية على أرصفة الشحن",
+          "مزامنة دقيقة مع أنظمة SAP و WMS"
+        ],
+        "specs": [
+          "تقنية UHF RFID وباركود",
+          "أجهزة صناعية IP65",
+          "ربط مباشر مع WMS"
+        ]
+      }
+    },
+    {
+      "id": "polymer-safety-barriers",
+      "category": "workplace-forklift-safety",
+      "sku": "ENT-SB-PAS13",
+      "image": "./assets/products/polymer-safety-barriers.jpg",
+      "brochurePdf": "./assets/brochures/entix-polymer-road-safety-barriers.pdf",
+      "en": {
+        "title": "Flexible Polymer Safety Barriers",
+        "shortDesc": "PAS 13 certified impact-absorbing memory-polymer pedestrian guardrails, rack-end protectors, and column guards that deflect forklift impacts without floor damage.",
+        "applications": [
+          "Warehouse Pedestrian Walkway Segregation",
+          "Pallet Rack-End & Structural Column Guarding",
+          "Cold-Storage & Food-Grade Facilities"
+        ],
+        "specs": [
+          "PAS 13 Certified",
+          "Memory Polymer Flex",
+          "Zero Floor Damage"
+        ]
+      },
+      "ar": {
+        "title": "حواجز السلامة المصنوعة من البوليمر المرن",
+        "shortDesc": "حواجز مشاة وواقيات أطراف الأرفف والأعمدة من البوليمر المرن المعتمد (PAS 13) لامتصاص صدمات الرافعات الشوكية وحماية الأرضيات دون الحاجة لإعادة الطلاء.",
+        "applications": [
+          "عزل وحماية ممرات المشاة داخل المستودعات",
+          "حماية أطراف الأرفف والأعمدة الإنشائية",
+          "مستودعات الأغذية والتبريد والمنشآت النظيفة"
+        ],
+        "specs": [
+          "معتمد PAS 13",
+          "بوليمر مرن ممتص للصدمات",
+          "يحمي الأرضية الخرسانية"
+        ]
+      }
+    },
+    {
+      "id": "road-safety-traffic",
+      "category": "workplace-forklift-safety",
+      "sku": "ENT-RS-CALM",
+      "image": "./assets/products/road-safety.jpg",
+      "brochurePdf": "./assets/brochures/entix-polymer-road-safety-barriers.pdf",
+      "en": {
+        "title": "Road Safety Barriers & Traffic Calming Systems",
+        "shortDesc": "High-visibility heavy-duty speed humps, wheel stops, corner guards, delineator posts, and modular traffic separation barriers built for high-UV Saudi roadways.",
+        "applications": [
+          "Industrial Compound Roadways & Yards",
+          "Multi-Storey Parking Facilities",
+          "Loading Dock & Approach Lanes"
+        ],
+        "specs": [
+          "UV-Stabilized GCC Grade",
+          "Reflective Cat-Eyes",
+          "Heavy Truck Rated"
+        ]
+      },
+      "ar": {
+        "title": "حواجز السلامة المرورية وأنظمة تهدئة السرعة",
+        "shortDesc": "مطبات تهدئة سرعة ثقيلة، مصدات عجلات، واقيات زوايا، وفواصل مسارات عالية الوضوح مقاومة للأشعة فوق البنفسجية ومصممة لحركة الشاحنات الثقيلة.",
+        "applications": [
+          "طرق وساحات المجمعات الصناعية",
+          "مواقف السيارات متعددة الطوابق",
+          "مسارات الدخول لأرصفة التحميل"
+        ],
+        "specs": [
+          "مقاوم لأشعة الشمس UV",
+          "عاكسات ليلية عالية",
+          "يتحمل الشاحنات الثقيلة"
+        ]
+      }
+    },
+    {
+      "id": "forklift-safety-solutions",
+      "category": "workplace-forklift-safety",
+      "sku": "ENT-FS-UWB",
+      "image": "./assets/products/forklift-safety.jpg",
+      "brochurePdf": "./assets/brochures/entix-forklift-safety-solutions.pdf",
+      "en": {
+        "title": "Forklift Collision Avoidance & Safety Systems",
+        "shortDesc": "Active UWB & AI pedestrian-to-forklift collision avoidance, LED red halo & blue arc safety zone projectors, automated zone speed limiters, and blind-intersection alerts.",
+        "applications": [
+          "High-Density Forklift & Pedestrian Aisles",
+          "Blind Warehouse Intersections & Dock Bays",
+          "Aramco / SABIC-Tier HSE Compliance Sites"
+        ],
+        "specs": [
+          "UWB / AI Detection",
+          "Red Halo & Blue Spot",
+          "Auto Speed Limiter"
+        ]
+      },
+      "ar": {
+        "title": "حلول سلامة الرافعات الشوكية ومنع التصادم",
+        "shortDesc": "أنظمة ذكية لمنع تصادم الرافعات الشوكية بالمشاة (UWB/AI)، إضاءات تحذيرية أرضية (هالة حمراء ونقطة زرقاء)، محددات سرعة حسب المنطقة، وتنبيهات التقاطعات العمياء.",
+        "applications": [
+          "ممرات الرافعات الشوكية والمشاة عالية الكثافة",
+          "التقاطعات العمياء ومناطق أرصفة الشحن",
+          "المواقع الصناعية الملتزمة بأعلى معايير السلامة HSE"
+        ],
+        "specs": [
+          "استشعار UWB وذكاء اصطناعي",
+          "إضاءة أمان أرضية LED",
+          "محدد سرعة تلقائي"
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-jubail-perimeter",
+      "category": "vehicle-perimeter",
+      "year": "2026",
+      "image": "./assets/projects/proj-jubail-perimeter.jpg",
+      "en": {
+        "title": "Hostile Vehicle Mitigation Gate — Petrochemical Support Complex",
+        "clientSector": "Energy & Petrochemicals",
+        "location": "Jubail Industrial City, KSA",
+        "scope": "Hydraulic K12 Road Blockers, Arm Barriers & Guardhouse PLC Interlock",
+        "summary": "Turnkey civil coordination, supply, and commissioning of dual-lane crash-rated wedge blockers synchronized with automatic boom barriers and emergency fast operation."
+      },
+      "ar": {
+        "title": "بوابة الحماية المحيطية عالية الأمان — مجمع دعم بتروكيماوي",
+        "clientSector": "الطاقة والبتروكيماويات",
+        "location": "مدينة الجبيل الصناعية، السعودية",
+        "scope": "مصدات طرق هيدروليكية K12 وحواجز ذراعية وربط غرفة الحراسة",
+        "summary": "توريد وتركيب وتشغيل كامل لمسارين من مصدات الطرق المقاومة للصدمات متزامنة مع الحواجز الذراعية ونظام الرفع السريع للطوارئ."
+      }
+    },
+    {
+      "id": "proj-khobar-hq-lobby",
+      "category": "pedestrian-access",
+      "year": "2026",
+      "image": "./assets/projects/proj-khobar-hq-lobby.jpg",
+      "en": {
+        "title": "Executive Lobby Speed Gates & Biometric Access Integration",
+        "clientSector": "Corporate Headquarters",
+        "location": "Al Khobar, Eastern Province, KSA",
+        "scope": "6-Lane Optical Speed Gates, 3D Facial Recognition & BMS/FACP Link",
+        "summary": "Seamless installation of brushed stainless steel optical swing gates equipped with facial/RFID readers and full fire-alarm free-egress compliance."
+      },
+      "ar": {
+        "title": "بوابات مرور سريعة وأنظمة تحكم بيومترية — مقر إداري رئيسي",
+        "clientSector": "المقرات الرئيسية والشركات",
+        "location": "الخبر، المنطقة الشرقية، السعودية",
+        "scope": "6 مسارات بوابات سريعة، تعرف ثلاثي الأبعاد على الوجه، وربط مع إنذار الحريق",
+        "summary": "تركيب وتشغيل بوابات مرور سريعة من الستانلس ستيل مزودة بقارئات الوجه وبطاقات الدخول مع توافق كامل مع أنظمة الإخلاء الآلي."
+      }
+    },
+    {
+      "id": "proj-dammam-logistics-dock",
+      "category": "industrial-doors-docks",
+      "year": "2026",
+      "image": "./assets/projects/proj-dammam-logistics-dock.jpg",
+      "en": {
+        "title": "18-Bay Turnkey Loading Dock & Insulated Sectional Doors",
+        "clientSector": "3PL Logistics & Distribution",
+        "location": "Dammam 2nd Industrial City, KSA",
+        "scope": "18 Hydraulic Dock Levelers, Dock Shelters, Bumpers & Sectional Doors",
+        "summary": "Complete loading bay outfitting designed for rapid 24/7 container turnaround, thermal containment, and dust protection across 18 dock positions."
+      },
+      "ar": {
+        "title": "تجهيز 18 رصيف تحميل متكامل وأبواب مقطعية معزولة",
+        "clientSector": "الخدمات اللوجستية والتوزيع 3PL",
+        "location": "المدينة الصناعية الثانية بالدمام، السعودية",
+        "scope": "18 جسر تحميل هيدروليكي، ستائر عزل، مصدات، وأبواب مقطعية معزولة",
+        "summary": "تجهيز متكامل لـ 18 رصيف شحن لضمان سرعة مناولة الحاويات على مدار الساعة مع أقصى درجات العزل الحراري والوقاية من الغبار."
+      }
+    },
+    {
+      "id": "proj-riyadh-coldstorage-doors",
+      "category": "industrial-doors-docks",
+      "year": "2025",
+      "image": "./assets/projects/proj-riyadh-coldstorage-doors.jpg",
+      "en": {
+        "title": "Cold-Chain Rapid Roll High-Speed Doors Deployment",
+        "clientSector": "Food & Pharmaceutical Cold Storage",
+        "location": "Riyadh Logistics Park, KSA",
+        "scope": "14 Insulated High-Speed Doors with Radar Actuation & Safety Light Curtains",
+        "summary": "Reduced refrigeration energy loss by eliminating door open dwell time with self-repairing 2.2 m/s rapid doors across chilled and ambient zones."
+      },
+      "ar": {
+        "title": "تركيب أبواب سريعة معزولة لمستودعات سلاسل التبريد",
+        "clientSector": "الأغذية والأدوية والتخزين المبرد",
+        "location": "الحديقة اللوجستية بالرياض، السعودية",
+        "scope": "14 باباً سريعاً معزولاً مع رادارات حركة وستائر أمان ضوئية",
+        "summary": "خفض فاقد التبريد بشكل ملموس عبر تركيب أبواب سريعة ذاتية الإصلاح بسرعة 2.2 م/ث للفصل الفوري بين مناطق التبريد والتحميل."
+      }
+    },
+    {
+      "id": "proj-dammam-racking-hub",
+      "category": "warehouse-racking-automation",
+      "year": "2026",
+      "image": "./assets/projects/proj-dammam-racking-hub.jpg",
+      "en": {
+        "title": "12,500-Pallet Selective & VNA Warehouse Racking System",
+        "clientSector": "FMCG & Industrial Distribution",
+        "location": "Dammam, Eastern Province, KSA",
+        "scope": "FEM-Engineered Pallet Racking, Rack-End Guards & Load Signage",
+        "summary": "Full warehouse CAD optimization, structural installation, and safety commissioning increasing usable pallet positions by 42% within existing footprint."
+      },
+      "ar": {
+        "title": "نظام أرفف طبليات بسعة 12,500 طبلية (انتقائي و VNA)",
+        "clientSector": "التوزيع الصناعي والسلع الاستهلاكية",
+        "location": "الدمام، المنطقة الشرقية، السعودية",
+        "scope": "أرفف طبليات بمعيار FEM، واقيات أطراف الأرفف، ولوحات الأحمال",
+        "summary": "إعادة تصميم هندسي كامل لمساحة المستودع وتنفيذ أرفف عالية الكثافة ساهمت في زيادة الطاقة التخزينية بنسبة 42% مع أعلى معايير السلامة."
+      }
+    },
+    {
+      "id": "proj-khobar-polymer-safety",
+      "category": "workplace-forklift-safety",
+      "year": "2026",
+      "image": "./assets/projects/proj-khobar-polymer-safety.jpg",
+      "en": {
+        "title": "Zero-Incident Warehouse Pedestrian & Forklift Safety Segregation",
+        "clientSector": "Manufacturing & Oilfield Supply",
+        "location": "Al Khobar Industrial Area, KSA",
+        "scope": "480m Flexible Polymer Guardrails, Column Protectors & Forklift Halo Zones",
+        "summary": "Comprehensive HSE warehouse upgrade separating pedestrian corridors from active forklift lanes using PAS 13 impact-absorbing polymer barriers."
+      },
+      "ar": {
+        "title": "مشروع فصل وتأمين ممرات المشاة والرافعات الشوكية",
+        "clientSector": "التصنيع وتوريدات حقول النفط",
+        "location": "المنطقة الصناعية بالخبر، السعودية",
+        "scope": "480 متر من حواجز البوليمر المرنة، واقيات أعمدة، وإضاءات أمان للرافعات",
+        "summary": "تطوير شامل لمعايير السلامة المهنية عبر فصل مسارات المشاة عن حركة الرافعات الشوكية باستخدام حواجز بوليمر مرنة معتمدة."
+      }
+    },
+    {
+      "id": "proj-jubail-vehicle-gate",
+      "category": "vehicle-perimeter",
+      "year": "2025",
+      "image": "./assets/projects/proj-jubail-vehicle-gate.jpg",
+      "en": {
+        "title": "Automated Heavy-Truck Gate & UHF RFID Arm Barriers",
+        "clientSector": "Industrial Logistics & Transport",
+        "location": "Jubail, Eastern Province, KSA",
+        "scope": "High-Cycle 6m Boom Barriers, Long-Range UHF Readers & Loop Detectors",
+        "summary": "Streamlined 800+ daily truck entries and exits with automated weighbridge gate interlocks and long-range RFID windshield tag verification."
+      },
+      "ar": {
+        "title": "بوابات الشاحنات المؤتمتة والحواجز الذراعية بتقنية UHF",
+        "clientSector": "النقل الثقيل والخدمات اللوجستية",
+        "location": "الجبيل، المنطقة الشرقية، السعودية",
+        "scope": "حواجز ذراعية 6 متر عالية التحمل، قارئات UHF طويلة المدى، وحساسات أرضية",
+        "summary": "أتمتة دخول وخروج أكثر من 800 شاحنة يومياً مع ربط مباشر ببطاقات المسافة الطويلة وحساسات الأمان الأرضية."
+      }
+    },
+    {
+      "id": "proj-dhahran-bollards",
+      "category": "vehicle-perimeter",
+      "year": "2026",
+      "image": "./assets/projects/proj-dhahran-bollards.jpg",
+      "en": {
+        "title": "Architectural Hydraulic Bollard Perimeter — Business Park",
+        "clientSector": "Commercial Real Estate & Energy Hub",
+        "location": "Dhahran, Eastern Province, KSA",
+        "scope": "24 AISI 316 Stainless Automatic Bollards with LED Crown & Remote Control",
+        "summary": "Delivered high-security anti-ram perimeter protection blending seamlessly into modern architectural stonework with centralized security desk control."
+      },
+      "ar": {
+        "title": "منظومة أعمدة أمنية هيدروليكية — مجمع أعمال حديث",
+        "clientSector": "التطوير التجاري ومراكز الأعمال",
+        "location": "الظهران، المنطقة الشرقية، السعودية",
+        "scope": "24 عموداً هيدروليكياً من الستانلس ستيل 316 مع إضاءة LED وتحكم مركزي",
+        "summary": "تنفيذ حماية محيطية متقدمة ضد الصدمات بتصميم معماري راقٍ ينسجم مع الواجهات الحديثة ويتكامل مع غرفة التحكم الأمني."
+      }
+    },
+    {
+      "id": "proj-jeddah-conveyor-sortation",
+      "category": "warehouse-racking-automation",
+      "year": "2025",
+      "image": "./assets/projects/proj-jeddah-conveyor-sortation.jpg",
+      "en": {
+        "title": "Automated Roller Conveyor & Overhead Barcode Sortation Arch",
+        "clientSector": "E-Commerce & Express Distribution",
+        "location": "Jeddah Islamic Port Logistics Zone, KSA",
+        "scope": "Motorized Roller Conveyors, RFID/Barcode Scanning Arch & WMS Link",
+        "summary": "Commissioned high-speed outbound parcel scanning and conveyor line improving dispatch accuracy to 99.8% and cutting manual handling labor."
+      },
+      "ar": {
+        "title": "خط سيور ناقلة مؤتمت وبوابة مسح باركود للفرز السريع",
+        "clientSector": "التجارة الإلكترونية والتوزيع السريع",
+        "location": "المنطقة اللوجستية بميناء جدة الإسلامي، السعودية",
+        "scope": "سيور بكرات كهربائية، بوابة قراءة باركود و RFID، وربط مع نظام WMS",
+        "summary": "تشغيل خط فرز ومسح آلي للطرود ساهم في رفع دقة الشحن إلى 99.8% وتقليص وقت تجهيز الطلبات بشكل ملحوظ."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "rating": 5,
+      "en": {
+        "author": "Eng. Khalid Al-Qahtani",
+        "role": "Facilities & Security Manager",
+        "company": "Eastern Petrochemical Logistics Co.",
+        "sector": "Petrochemicals & Energy",
+        "location": "Jubail, KSA",
+        "quote": "Entix Solutions delivered our high-security road blockers and boom barriers ahead of schedule with complete civil drawings and flawless PLC integration. Their AMC response time in the Eastern Province is unmatched."
+      },
+      "ar": {
+        "author": "م. خالد القحطاني",
+        "role": "مدير المرافق والأمن الصناعي",
+        "company": "الشركة الشرقية للخدمات اللوجستية البتروكيماوية",
+        "sector": "البتروكيماويات والطاقة",
+        "location": "الجبيل، السعودية",
+        "quote": "نفّذت شركة إنتيكس سوليشنز مشروع مصدات الطرق والحواجز الذراعية قبل الموعد المحدد مع مخططات هندسية دقيقة وربط ممتاز بغرفة التحكم. سرعة استجابتهم ضمن عقد الصيانة السنوي في المنطقة الشرقية استثنائية."
+      }
+    },
+    {
+      "id": "rev-2",
+      "rating": 5,
+      "en": {
+        "author": "Tariq Al-Zahrani",
+        "role": "Operations Director",
+        "company": "Gulf Horizon 3PL Warehousing",
+        "sector": "3PL Logistics",
+        "location": "Dammam, KSA",
+        "quote": "From 18 hydraulic dock levelers and insulated sectional doors to our FEM-certified pallet racking, working with one engineered partner saved us weeks of contractor coordination."
+      },
+      "ar": {
+        "author": "طارق الزهراني",
+        "role": "مدير العمليات اللوجستية",
+        "company": "أفق الخليج للتخزين والخدمات اللوجستية",
+        "sector": "الخدمات اللوجستية 3PL",
+        "location": "الدمام، السعودية",
+        "quote": "من تجهيز 18 رصيف تحميل هيدروليكي وأبواب مقطعية معزولة وحتى تنفيذ أرفف الطبليات المعتمدة، التعامل مع شريك هندسي واحد وفّر علينا أسابيع من التنسيق بين المقاولين."
+      }
+    },
+    {
+      "id": "rev-3",
+      "rating": 5,
+      "en": {
+        "author": "Faisal Al-Subaie",
+        "role": "HSE & Plant Safety Lead",
+        "company": "Arabian Industrial Fabrication",
+        "sector": "Industrial Manufacturing",
+        "location": "Al Khobar, KSA",
+        "quote": "Installing Entix flexible polymer barriers and forklift collision-avoidance zones transformed our warehouse safety audit score. Zero floor anchor repairs even after accidental forklift bumps."
+      },
+      "ar": {
+        "author": "فيصل السبيعي",
+        "role": "رئيس السلامة والصحة المهنية HSE",
+        "company": "الشركة العربية للتصنيع الصناعي",
+        "sector": "التصنيع الصناعي",
+        "location": "الخبر، السعودية",
+        "quote": "تركيب حواجز البوليمر المرنة وأنظمة منع تصادم الرافعات الشوكية من إنتيكس رفع تقييم تدقيق السلامة في مستودعاتنا إلى أعلى مستوى، دون أي أضرار للأرضية الخرسانية حتى عند الاحتكاك."
+      }
+    },
+    {
+      "id": "rev-4",
+      "rating": 5,
+      "en": {
+        "author": "Eng. Mohammed Al-Harbi",
+        "role": "MEP Project Director",
+        "company": "Al-Sharqiah Commercial Developments",
+        "sector": "Commercial Real Estate",
+        "location": "Dhahran, KSA",
+        "quote": "The architectural stainless steel bollards and executive lobby optical speed gates met every consultant submittal specification on the first review. Clean installation and thorough commissioning documentation."
+      },
+      "ar": {
+        "author": "م. محمد الحربي",
+        "role": "مدير مشاريع الأنظمة الكهروميكانيكية",
+        "company": "الشرقية للتطوير التجاري",
+        "sector": "العقارات التجارية",
+        "location": "الظهران، السعودية",
+        "quote": "الأعمدة الأمنية المصنوعة من الستانلس ستيل وبوابات المرور السريعة في البهو الرئيسي طابقت كافة مواصفات الاستشاري من أول اعتماد فني، مع تنفيذ احترافي وتوثيق تشغيل متكامل."
+      }
+    },
+    {
+      "id": "rev-5",
+      "rating": 5,
+      "en": {
+        "author": "Saud Al-Otaibi",
+        "role": "Supply Chain Manager",
+        "company": "Najd Cold-Chain Distribution",
+        "sector": "Cold Storage & Food",
+        "location": "Riyadh, KSA",
+        "quote": "Our freezer rapid roll doors and inflatable dock shelters have held up impeccably through peak Saudi summer heat. Noticeable drop in chiller runtime and fast support from the Entix technical team."
+      },
+      "ar": {
+        "author": "سعود العتيبي",
+        "role": "مدير سلاسل الإمداد",
+        "company": "نجد لتوزيع سلاسل التبريد",
+        "sector": "التخزين المبرد والأغذية",
+        "location": "الرياض، السعودية",
+        "quote": "الأبواب السريعة لمستودعات التجميد وعوازل الأرصفة الهوائية أثبتت كفاءة عالية خلال ذروة حرارة الصيف، مع انخفاض واضح في استهلاك التبريد ودعم فني سريع من فريق إنتيكس."
+      }
+    },
+    {
+      "id": "rev-6",
+      "rating": 5,
+      "en": {
+        "author": "Abdullah Al-Ghamdi",
+        "role": "Procurement & Vendor Compliance Lead",
+        "company": "Red Sea Express Fulfillment",
+        "sector": "E-Commerce & Warehousing",
+        "location": "Jeddah, KSA",
+        "quote": "Transparent Saudi corporate registration, fast formal BOQ turnaround, and reliable post-commissioning maintenance. Their conveyor and RFID portal integration boosted our daily dispatch capacity."
+      },
+      "ar": {
+        "author": "عبدالله الغامدي",
+        "role": "رئيس المشتريات واعتماد الموردين",
+        "company": "البحر الأحمر للحلول اللوجستية السريعة",
+        "sector": "التجارة الإلكترونية والمستودعات",
+        "location": "جدة، السعودية",
+        "quote": "وضوح تام في المستندات النظامية السعودية، استجابة سريعة في تسعير جداول الكميات، والتزام مميز بخدمات ما بعد التشغيل. مشروع السيور الناقلة وبوابة RFID رفع طاقتنا التوزيعية اليومية."
+      }
+    }
+  ]
+}

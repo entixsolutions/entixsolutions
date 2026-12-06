@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.entixsolutions.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.entixsolutions.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.entixsolutions.com/?lang=ar"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.entixsolutions.com/arm-barrier.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.entixsolutions.com/arm-barrier.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.entixsolutions.com/arm-barrier.html?lang=ar"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.98</priority>
+  </url>
+  <url>
+    <loc>https://www.entixsolutions.com/products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.entixsolutions.com/products.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.entixsolutions.com/products.html?lang=ar"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.entixsolutions.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.entixsolutions.com/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.entixsolutions.com/contact.html?lang=ar"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+</urlset>
